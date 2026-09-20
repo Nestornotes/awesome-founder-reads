@@ -93,6 +93,7 @@ These come up repeatedly in founder circles:
 - *Crossing the Chasm* — Geoffrey Moore
 - *Rework* — Jason Fried & DHH
 - *Almanack of Naval Ravikant* — free at nav.al
+- *The Inside-Out Entrepreneur* — Mohamed F. Ahmed (mental conditioning for the founder, not just the company)
 
 ---
 
