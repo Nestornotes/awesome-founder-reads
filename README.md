@@ -54,6 +54,7 @@ Maintained by the [Nestornotes](https://nestornotes.com) team. PRs welcome.
 - **[Indie Hackers](https://indiehackers.com)** — Revenue numbers, AMA interviews, and community threads from bootstrapped founders. `weekly`
 - **[Bootstrapped Founder](https://thebootstrappedfounder.com)** — Arvid Kahl. Building in public, audience-first businesses. `weekly`
 - **[MicroConf](https://microconf.com/newsletter)** — For self-funded SaaS founders. Practical, no-BS. `weekly`
+- **[RadarMakers](https://radarmakers.com/community)** — Sourced guides for makers on launching and running a small product, next to a free launch directory. `irregular`
 - **[Failory](https://failory.com)** — Startup post-mortems and lessons from failure. Underrated. `biweekly`
 
 ---
